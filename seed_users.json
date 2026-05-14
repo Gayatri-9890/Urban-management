@@ -1,0 +1,101 @@
+{
+  "seed": [
+    {
+      "id": "4a63776b-af88-4069-9305-76399bf2c374",
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@example.com",
+      "password_hash": "$2b$12$wIIbuQqaguHwiLg3NHiJ5ux.53wD4w5PnJLbzZA4o1oJ7sr8RuMm.",
+      "role": "admin",
+      "metadata": {
+        "system_access_level": "super"
+      }
+    },
+    {
+      "id": "f0d44d07-0520-4ac8-8100-4555c1daa6f7",
+      "name": "Sangeeta Rao",
+      "email": "sangeeta.rao@example.com",
+      "password_hash": "$2b$12$4mJSSUH8qscbfBF2sE.vtevPdKdxpyNXymg1ixGPUpxwp.HkN5YVq",
+      "role": "supervisor",
+      "metadata": {
+        "zone": "Zone A",
+        "num_workers": 3
+      }
+    },
+    {
+      "id": "854a445a-0c19-4a8b-b1c0-cfcb2b6f425b",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "password_hash": "$2b$12$B7apkxEKnkuGvrwyNMhS6.lKxXhFeEFNrGbwuAr1ywnKilr9lLWMW",
+      "role": "supervisor",
+      "metadata": {
+        "zone": "Zone B",
+        "num_workers": 2
+      }
+    },
+    {
+      "id": "666ddf49-3fa9-4a43-bc24-a96c844ee4b2",
+      "name": "Ramesh Kumar",
+      "email": "ramesh.kumar@example.com",
+      "password_hash": "$2b$12$BEboGy0g8WqOJKgb5nyxQukM29CRxsSqoZUpzb.AYPXkQukGmgVJG",
+      "role": "worker",
+      "metadata": {
+        "assigned_area": "Sector 12",
+        "bins_count": 12
+      }
+    },
+    {
+      "id": "910bae02-6bb0-4b78-b858-f11d06c74601",
+      "name": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "password_hash": "$2b$12$lAElFCil42htyn0sTBrR6uPYE/AITU3nHMetKPsm2WvCHxKNQ7ECa",
+      "role": "worker",
+      "metadata": {
+        "assigned_area": "Sector 7",
+        "bins_count": 13
+      }
+    },
+    {
+      "id": "5d3a9880-1e45-4fc3-890f-9192233639b9",
+      "name": "Mohammed Irfan",
+      "email": "mohammed.irfan@example.com",
+      "password_hash": "$2b$12$kZdQjKnG1o2py5IGD/qoFe2syjr30naNjzXXIe71jJ9//3yoFvP3S",
+      "role": "worker",
+      "metadata": {
+        "assigned_area": "Market Area",
+        "bins_count": 14
+      }
+    },
+    {
+      "id": "4dd551ad-6ea0-40df-8d52-28dc613a2ffb",
+      "name": "Anita Desai",
+      "email": "anita.desai@example.com",
+      "password_hash": "$2b$12$iggdmwgU0kzD6Tv.YXhcYOCrGx28aHBoVJDhphhBqizhrGEiWUvki",
+      "role": "worker",
+      "metadata": {
+        "assigned_area": "Railway Colony",
+        "bins_count": 15
+      }
+    },
+    {
+      "id": "d1f29f74-75fc-4f09-8909-1175335915c7",
+      "name": "Karan Verma",
+      "email": "karan.verma@example.com",
+      "password_hash": "$2b$12$pQ0FpdFRjEthnZZsVHu4S.iETjd/6I4SDHJ3u83HFTuLmQp95x6GG",
+      "role": "worker",
+      "metadata": {
+        "assigned_area": "Industrial Park",
+        "bins_count": 16
+      }
+    }
+  ],
+  "credentials": {
+    "arjun.mehta@example.com": "AdminPass!23",
+    "sangeeta.rao@example.com": "Supra1!Pass",
+    "vikram.singh@example.com": "Supra2!Pass",
+    "ramesh.kumar@example.com": "Worker1!23",
+    "priya.patel@example.com": "Worker2!23",
+    "mohammed.irfan@example.com": "Worker3!23",
+    "anita.desai@example.com": "Worker4!23",
+    "karan.verma@example.com": "Worker5!23"
+  }
+}

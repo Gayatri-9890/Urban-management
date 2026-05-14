@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+pydantic
+alembic
+python-dotenv
+passlib[bcrypt]
+bcrypt>=4.0.1,<4.1
+python-jose[cryptography]
+python-multipart
+qrcode
+Pillow
+opencv-python-headless

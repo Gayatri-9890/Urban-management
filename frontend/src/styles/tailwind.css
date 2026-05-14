@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Arial';
+    margin: 0;
+    background: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+::selection {
+    background: rgba(20, 184, 166, .28);
+}
+
+.uwi-marker,
+.uwi-worker-marker {
+    border: 0;
+    background: transparent;
+}
+
+.uwi-marker span,
+.uwi-worker-marker span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 9999px;
+    border: 2px solid rgba(255, 255, 255, .9);
+}
+
+.uwi-marker span::after,
+.uwi-worker-marker span::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 9999px;
+    animation: uwi-pulse 1.8s infinite;
+}
+
+.uwi-marker-cleaned span {
+    background: #22c55e;
+    box-shadow: 0 0 24px rgba(34, 197, 94, .75);
+}
+
+.uwi-marker-cleaned span::after {
+    border: 2px solid rgba(34, 197, 94, .55);
+}
+
+.uwi-marker-pending span {
+    background: #eab308;
+    box-shadow: 0 0 24px rgba(234, 179, 8, .75);
+}
+
+.uwi-marker-pending span::after {
+    border: 2px solid rgba(234, 179, 8, .55);
+}
+
+.uwi-marker-missed span {
+    background: #ef4444;
+    box-shadow: 0 0 28px rgba(239, 68, 68, .85);
+}
+
+.uwi-marker-missed span::after {
+    border: 2px solid rgba(239, 68, 68, .6);
+}
+
+.uwi-worker-marker span {
+    background: linear-gradient(135deg, #38bdf8, #22c55e);
+    box-shadow: 0 0 30px rgba(56, 189, 248, .85);
+}
+
+.uwi-worker-marker span::after {
+    border: 2px solid rgba(56, 189, 248, .58);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+    background: #111827;
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, .12);
+}
+
+@keyframes uwi-pulse {
+    0% {
+        transform: scale(.55);
+        opacity: .85;
+    }
+    100% {
+        transform: scale(1.7);
+        opacity: 0;
+    }
+}
